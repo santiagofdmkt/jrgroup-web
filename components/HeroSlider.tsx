@@ -1,6 +1,5 @@
 ﻿"use client";
 
-import NextLink from "next/link";
 import { useEffect, useState } from "react";
 import { linkWhatsapp } from "@/data/contacto";
 import FormularioLead from "@/components/FormularioLead";
@@ -68,13 +67,7 @@ export default function HeroSlider() {
           </p>
 
           <div className={`mt-9 hidden gap-3 lg:flex ${entrada("delay-300")}`}>
-            <NextLink
-              href="#contacto"
-              className="group inline-flex items-center justify-center gap-2 rounded-full bg-jr-azul px-8 py-4 text-base font-bold text-white shadow-xl shadow-jr-azul/40 transition hover:-translate-y-0.5 hover:bg-jr-azul-oscuro"
-            >
-              Quiero mi cotización gratis
-              <span className="transition group-hover:translate-x-1">→</span>
-            </NextLink>
+
             <a
               href={linkWhatsapp()}
               target="_blank"
