@@ -67,7 +67,7 @@ export default function HeroSlider() {
             <strong className="text-white">planes y valores</strong>. Sin costo y sin compromiso.
           </p>
 
-          <div className={`mt-9 flex flex-col gap-3 sm:flex-row ${entrada("delay-300")}`}>
+          <div className={`mt-9 hidden gap-3 lg:flex ${entrada("delay-300")}`}>
             <NextLink
               href="#contacto"
               className="group inline-flex items-center justify-center gap-2 rounded-full bg-jr-azul px-8 py-4 text-base font-bold text-white shadow-xl shadow-jr-azul/40 transition hover:-translate-y-0.5 hover:bg-jr-azul-oscuro"
@@ -105,6 +105,17 @@ export default function HeroSlider() {
         {/* Formulario de cotizacion: lo primero que ve el usuario */}
         <div id="contacto" className={`w-full scroll-mt-28 lg:justify-self-end lg:max-w-[560px] ${entrada("delay-500")}`}>
           <FormularioLead compacto />
+
+          {/* Solo mobile: WhatsApp debajo del formulario */}
+          <a
+            href={linkWhatsapp()}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-4 flex w-full items-center justify-center gap-2 rounded-full border border-white/25 bg-white/10 px-8 py-4 text-base font-bold text-white backdrop-blur transition hover:bg-white/20 lg:hidden"
+          >
+            <span className="h-2.5 w-2.5 rounded-full bg-emerald-400" />
+            Consultar por WhatsApp
+          </a>
         </div>
       </div>
     </section>
