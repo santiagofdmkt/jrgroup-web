@@ -51,14 +51,14 @@ export default function Home() {
     <div className="relative overflow-hidden bg-gradient-to-b from-[#0b1b36] via-[#0f2a3a] to-[#122d2f]">
       {/* Luces difusas de fondo en toda la home, igual que el footer */}
       <div aria-hidden className="pointer-events-none absolute inset-0">
-        <div className="absolute -left-32 -top-32 h-[30rem] w-[30rem] rounded-full bg-[#2a6fd6]/30 blur-3xl" />
-        <div className="absolute -right-40 top-[500px] h-[32rem] w-[32rem] rounded-full bg-[#17b3a6]/20 blur-3xl" />
-        <div className="absolute -left-40 top-[1100px] h-[32rem] w-[32rem] rounded-full bg-[#B59963]/15 blur-3xl" />
-        <div className="absolute -right-32 top-[1800px] h-[30rem] w-[30rem] rounded-full bg-[#2a6fd6]/30 blur-3xl" />
-        <div className="absolute -left-40 top-[2500px] h-[32rem] w-[32rem] rounded-full bg-[#17b3a6]/20 blur-3xl" />
-        <div className="absolute -right-40 top-[3200px] h-[32rem] w-[32rem] rounded-full bg-[#B59963]/15 blur-3xl" />
-        <div className="absolute -left-32 top-[3900px] h-[30rem] w-[30rem] rounded-full bg-[#2d6e72]/40 blur-3xl" />
-        <div className="absolute -right-32 top-[4500px] h-[30rem] w-[30rem] rounded-full bg-[#17b3a6]/20 blur-3xl" />
+        <div className="absolute -left-32 -top-32 h-[30rem] w-[30rem] rounded-full bg-[radial-gradient(circle,rgba(42,111,214,0.38),transparent_70%)]" />
+        <div className="absolute -right-40 top-[500px] h-[32rem] w-[32rem] rounded-full bg-[radial-gradient(circle,rgba(23,179,166,0.28),transparent_70%)]" />
+        <div className="absolute -left-40 top-[1100px] h-[32rem] w-[32rem] rounded-full bg-[radial-gradient(circle,rgba(181,153,99,0.2),transparent_70%)]" />
+        <div className="absolute -right-32 top-[1800px] h-[30rem] w-[30rem] rounded-full bg-[radial-gradient(circle,rgba(42,111,214,0.38),transparent_70%)]" />
+        <div className="absolute -left-40 top-[2500px] h-[32rem] w-[32rem] rounded-full bg-[radial-gradient(circle,rgba(23,179,166,0.28),transparent_70%)]" />
+        <div className="absolute -right-40 top-[3200px] h-[32rem] w-[32rem] rounded-full bg-[radial-gradient(circle,rgba(181,153,99,0.2),transparent_70%)]" />
+        <div className="absolute -left-32 top-[3900px] h-[30rem] w-[30rem] rounded-full bg-[radial-gradient(circle,rgba(45,110,114,0.5),transparent_70%)]" />
+        <div className="absolute -right-32 top-[4500px] h-[30rem] w-[30rem] rounded-full bg-[radial-gradient(circle,rgba(23,179,166,0.28),transparent_70%)]" />
       </div>
       {/* 1. HERO: dos ramas del negocio bien identificadas */}
       <section className="relative px-3 pb-3 pt-3 md:px-4 md:pb-4">
@@ -152,7 +152,7 @@ export default function Home() {
 
       {/* 3. PREPAGAS: logos a tarjeta completa sobre fondo verde */}
       <section id="prepagas" className="relative scroll-mt-24 overflow-hidden py-16 md:py-20" style={{ backgroundColor: FRANJA }}>
-        <div className="pointer-events-none absolute -right-32 -top-32 h-96 w-96 rounded-full bg-[#B59963]/25 blur-3xl" />
+        <div className="pointer-events-none absolute -right-32 -top-32 h-96 w-96 rounded-full bg-[radial-gradient(circle,rgba(181,153,99,0.3),transparent_70%)]" />
         <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#B59963]/60 to-transparent" />
         <div className="relative mx-auto max-w-6xl px-4">
           <div className="mb-8 flex flex-wrap items-end justify-between gap-4">

@@ -15,8 +15,8 @@ export default function Footer() {
       {/* Luces de fondo y linea dorada arriba */}
       <div aria-hidden className="pointer-events-none absolute inset-0">
         <div className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-[#1D4447] via-[#B59963] to-[#1D4447]" />
-        <div className="absolute -left-32 -top-32 h-80 w-80 rounded-full bg-[#2d6e72]/40 blur-3xl" />
-        <div className="absolute -bottom-40 -right-24 h-96 w-96 rounded-full bg-[#B59963]/15 blur-3xl" />
+        <div className="absolute -left-32 -top-32 h-80 w-80 rounded-full bg-[radial-gradient(circle,rgba(45,110,114,0.5),transparent_70%)]" />
+        <div className="absolute -bottom-40 -right-24 h-96 w-96 rounded-full bg-[radial-gradient(circle,rgba(181,153,99,0.2),transparent_70%)]" />
       </div>
 
       <div className="relative mx-auto grid max-w-6xl grid-cols-2 gap-x-6 gap-y-10 px-4 pb-10 pt-14 sm:gap-12 lg:grid-cols-[1.3fr_1.2fr_1fr_0.8fr] lg:pb-12 lg:pt-16">

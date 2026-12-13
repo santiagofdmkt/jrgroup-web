@@ -34,10 +34,10 @@ export default async function PaginaSeguro({ params }: { params: Promise<{ segur
     <div className="relative overflow-hidden bg-gradient-to-b from-[#0b1b36] via-[#0f2a3a] to-[#122d2f]">
       {/* Luces difusas de fondo, igual que la home y el footer */}
       <div aria-hidden className="pointer-events-none absolute inset-0">
-        <div className="absolute -left-40 top-[450px] h-[32rem] w-[32rem] rounded-full bg-[#2a6fd6]/30 blur-3xl" />
-        <div className="absolute -right-40 top-[900px] h-[30rem] w-[30rem] rounded-full bg-[#17b3a6]/20 blur-3xl" />
-        <div className="absolute -left-32 top-[1500px] h-[30rem] w-[30rem] rounded-full bg-[#B59963]/15 blur-3xl" />
-        <div className="absolute -right-32 top-[2100px] h-[30rem] w-[30rem] rounded-full bg-[#2d6e72]/40 blur-3xl" />
+        <div className="absolute -left-40 top-[450px] h-[32rem] w-[32rem] rounded-full bg-[radial-gradient(circle,rgba(42,111,214,0.38),transparent_70%)]" />
+        <div className="absolute -right-40 top-[900px] h-[30rem] w-[30rem] rounded-full bg-[radial-gradient(circle,rgba(23,179,166,0.28),transparent_70%)]" />
+        <div className="absolute -left-32 top-[1500px] h-[30rem] w-[30rem] rounded-full bg-[radial-gradient(circle,rgba(181,153,99,0.2),transparent_70%)]" />
+        <div className="absolute -right-32 top-[2100px] h-[30rem] w-[30rem] rounded-full bg-[radial-gradient(circle,rgba(45,110,114,0.5),transparent_70%)]" />
       </div>
 
       {/* 1. HERO con foto */}
