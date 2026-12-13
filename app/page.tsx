@@ -158,7 +158,7 @@ export default function Home() {
           <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
             <div>
               <p className="text-xs font-bold tracking-[0.16em]" style={{ color: DORADO }}>02 · PREPAGAS</p>
-              <h2 className="mt-1 text-3xl font-extrabold text-white md:text-4xl">10 prepagas, un solo asesor</h2>
+              <h2 className="mt-1 text-3xl font-extrabold text-white md:text-4xl">10 prepagas, un solo lugar</h2>
               <p className="mt-2 text-white/70">Tocá una y mirá sus planes.</p>
             </div>
             <NextLink href="/prepagas" className={`${BOTON} text-white ring-white/30`} style={{ backgroundColor: DORADO }}>
