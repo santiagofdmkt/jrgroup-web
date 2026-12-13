@@ -1,13 +1,14 @@
 "use client";
 
-import Image from "next/image";
-import Link from "next/link";
+import NextImage from "next/image";
+import NextLink from "next/link";
 import { useState } from "react";
 
 const menu = [
   { texto: "Inicio", href: "/" },
-  { texto: "Prepagas", href: "/#prepagas" },
-  { texto: "Cómo trabajamos", href: "/#como-trabajamos" },
+  { texto: "Seguros", href: "/#seguros" },
+  { texto: "Prepagas", href: "/prepagas" },
+  { texto: "Quiénes somos", href: "/#quienes-somos" },
   { texto: "Contacto", href: "/#contacto" },
 ];
 
@@ -15,68 +16,76 @@ export default function Header() {
   const [abierto, setAbierto] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 bg-white shadow-sm">
+    <header className="sticky top-0 z-40 bg-[#122d2f]/95 shadow-lg shadow-black/20 backdrop-blur-md">
+      {/* Barra principal: logo escudo + menu + boton dorado */}
       <div className="mx-auto flex h-20 max-w-6xl items-center justify-between px-4">
-        <Link href="/" onClick={() => setAbierto(false)}>
-          <Image
-            src="/img/logo-jr-group.png"
-            alt="JR Group Asesores"
-            width={174}
-            height={64}
+        <NextLink href="/" onClick={() => setAbierto(false)}>
+          <NextImage
+            src="/img/logo-jr-escudo-claro.png"
+            alt="JR Group - Protección integral, salud y retiro"
+            width={776}
+            height={200}
             priority
-            className="h-16 w-auto"
+            className="h-12 w-auto md:h-14"
           />
-        </Link>
+        </NextLink>
 
-        <nav className="hidden items-center gap-8 md:flex">
+        <nav className="hidden items-center gap-7 md:flex">
           {menu.map((item) => (
-            <Link
+            <NextLink
               key={item.href}
               href={item.href}
-              className="text-sm font-medium uppercase tracking-wide text-jr-texto hover:text-jr-azul"
+              className="group/item relative py-2 text-sm font-semibold uppercase tracking-wide text-white/85 transition hover:text-[#C2A46D]"
             >
               {item.texto}
-            </Link>
+              {/* Rayita dorada que crece al pasar el mouse */}
+              <span className="absolute inset-x-0 -bottom-0.5 h-0.5 origin-left scale-x-0 rounded-full bg-[#B59963] transition duration-300 group-hover/item:scale-x-100" />
+            </NextLink>
           ))}
-          <Link
+          <NextLink
             href="/#contacto"
-            className="rounded bg-jr-azul px-5 py-2.5 text-sm font-bold uppercase text-white hover:bg-jr-azul-oscuro"
+            className="rounded-xl bg-gradient-to-r from-[#B59963] to-[#C2A46D] px-6 py-3 text-sm font-bold uppercase tracking-wide text-[#122d2f] shadow-md ring-0 ring-[#C2A46D]/40 transition duration-300 hover:-translate-y-0.5 hover:shadow-xl hover:ring-4"
           >
             Cotizá gratis
-          </Link>
+          </NextLink>
         </nav>
 
+        {/* Boton hamburguesa (solo celular) */}
         <button
           type="button"
           aria-label="Abrir menú"
           onClick={() => setAbierto(!abierto)}
           className="flex h-10 w-10 flex-col items-center justify-center gap-1.5 md:hidden"
         >
-          <span className="block h-0.5 w-6 bg-jr-azul" />
-          <span className="block h-0.5 w-6 bg-jr-azul" />
-          <span className="block h-0.5 w-6 bg-jr-azul" />
+          <span className="block h-0.5 w-6 bg-[#C2A46D]" />
+          <span className="block h-0.5 w-6 bg-[#C2A46D]" />
+          <span className="block h-0.5 w-6 bg-[#C2A46D]" />
         </button>
       </div>
 
+      {/* Linea dorada fina abajo del header */}
+      <div className="h-px bg-gradient-to-r from-transparent via-[#B59963]/60 to-transparent" />
+
+      {/* Menu desplegable del celular */}
       {abierto && (
-        <nav className="border-t border-gray-100 bg-white px-4 pb-4 md:hidden">
+        <nav className="bg-[#122d2f] px-4 pb-4 md:hidden">
           {menu.map((item) => (
-            <Link
+            <NextLink
               key={item.href}
               href={item.href}
               onClick={() => setAbierto(false)}
-              className="block border-b border-gray-100 py-3 text-sm font-medium uppercase text-jr-texto"
+              className="block border-b border-white/10 py-3 text-sm font-semibold uppercase text-white/85 hover:text-[#C2A46D]"
             >
               {item.texto}
-            </Link>
+            </NextLink>
           ))}
-          <Link
+          <NextLink
             href="/#contacto"
             onClick={() => setAbierto(false)}
-            className="mt-4 block rounded bg-jr-azul py-3 text-center text-sm font-bold uppercase text-white"
+            className="mt-4 block rounded-xl bg-gradient-to-r from-[#B59963] to-[#C2A46D] py-3 text-center text-sm font-bold uppercase text-[#122d2f]"
           >
             Cotizá gratis
-          </Link>
+          </NextLink>
         </nav>
       )}
     </header>
