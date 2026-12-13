@@ -31,19 +31,19 @@ export default async function PaginaSeguro({ params }: { params: Promise<{ segur
   const otros = seguros.filter((o) => o.slug !== s.slug).slice(0, 4);
 
   return (
-    <div className="relative overflow-hidden" style={{ backgroundColor: VERDE_OSCURO }}>
+    <div className="relative overflow-hidden bg-gradient-to-b from-[#0b1b36] via-[#0f2a3a] to-[#122d2f]">
       {/* Luces difusas de fondo, igual que la home y el footer */}
       <div aria-hidden className="pointer-events-none absolute inset-0">
-        <div className="absolute -left-40 top-[450px] h-[32rem] w-[32rem] rounded-full bg-[#2d6e72]/40 blur-3xl" />
-        <div className="absolute -right-40 top-[900px] h-[30rem] w-[30rem] rounded-full bg-[#B59963]/15 blur-3xl" />
-        <div className="absolute -left-32 top-[1500px] h-[30rem] w-[30rem] rounded-full bg-[#2d6e72]/35 blur-3xl" />
+        <div className="absolute -left-40 top-[450px] h-[32rem] w-[32rem] rounded-full bg-[#2a6fd6]/30 blur-3xl" />
+        <div className="absolute -right-40 top-[900px] h-[30rem] w-[30rem] rounded-full bg-[#17b3a6]/20 blur-3xl" />
+        <div className="absolute -left-32 top-[1500px] h-[30rem] w-[30rem] rounded-full bg-[#B59963]/15 blur-3xl" />
         <div className="absolute -right-32 top-[2100px] h-[30rem] w-[30rem] rounded-full bg-[#2d6e72]/40 blur-3xl" />
       </div>
 
       {/* 1. HERO con foto */}
       <section className="relative flex min-h-[460px] items-end overflow-hidden md:min-h-[540px]">
         <NextImage src={s.foto} alt={s.titulo} fill priority sizes="100vw" className="object-cover" />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#122d2f] via-[#122d2f]/60 to-[#122d2f]/10" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#0b1b36] via-[#0b1b36]/60 to-[#0b1b36]/10" />
         <div className="relative mx-auto w-full max-w-6xl px-4 pb-12 text-white md:pb-16">
           <p className="text-sm text-white/70">
             <NextLink href="/" className="hover:text-[#C2A46D]">Inicio</NextLink> ›{" "}

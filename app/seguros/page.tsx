@@ -12,12 +12,12 @@ export const metadata: Metadata = {
 
 export default function PaginaSeguros() {
   return (
-    <div className="relative overflow-hidden bg-[#122d2f]">
+    <div className="relative overflow-hidden bg-gradient-to-b from-[#0b1b36] via-[#0f2a3a] to-[#122d2f]">
       {/* Luces difusas de fondo, igual que la home y el footer */}
       <div aria-hidden className="pointer-events-none absolute inset-0">
-        <div className="absolute -left-32 -top-32 h-[30rem] w-[30rem] rounded-full bg-[#2d6e72]/40 blur-3xl" />
-        <div className="absolute -right-40 top-[400px] h-[32rem] w-[32rem] rounded-full bg-[#B59963]/15 blur-3xl" />
-        <div className="absolute -left-40 top-[1000px] h-[32rem] w-[32rem] rounded-full bg-[#2d6e72]/40 blur-3xl" />
+        <div className="absolute -left-32 -top-32 h-[30rem] w-[30rem] rounded-full bg-[#2a6fd6]/30 blur-3xl" />
+        <div className="absolute -right-40 top-[400px] h-[32rem] w-[32rem] rounded-full bg-[#17b3a6]/20 blur-3xl" />
+        <div className="absolute -left-40 top-[1000px] h-[32rem] w-[32rem] rounded-full bg-[#B59963]/15 blur-3xl" />
       </div>
 
       <section className="relative py-14 text-white md:py-20">

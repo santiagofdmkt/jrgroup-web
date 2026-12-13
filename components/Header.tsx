@@ -16,7 +16,7 @@ export default function Header() {
   const [abierto, setAbierto] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 bg-[#122d2f]/95 shadow-lg shadow-black/20 backdrop-blur-md">
+    <header className="sticky top-0 z-40 bg-[#0b1b36]/90 shadow-lg shadow-black/20 backdrop-blur-md">
       {/* Barra principal: logo escudo + menu + boton dorado */}
       <div className="mx-auto flex h-20 max-w-6xl items-center justify-between px-4">
         <NextLink href="/" onClick={() => setAbierto(false)}>
@@ -68,7 +68,7 @@ export default function Header() {
 
       {/* Menu desplegable del celular */}
       {abierto && (
-        <nav className="bg-[#122d2f] px-4 pb-4 md:hidden">
+        <nav className="bg-[#0b1b36] px-4 pb-4 md:hidden">
           {menu.map((item) => (
             <NextLink
               key={item.href}
