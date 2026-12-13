@@ -48,7 +48,7 @@ const BOTON =
 
 export default function Home() {
   return (
-    <div className="relative overflow-hidden bg-gradient-to-b from-[#0b1b36] via-[#0f2a3a] to-[#122d2f]">
+    <div className="relative overflow-clip bg-gradient-to-b from-[#0b1b36] via-[#0f2a3a] to-[#122d2f]">
       {/* Luces difusas de fondo en toda la home, igual que el footer */}
       <div aria-hidden className="pointer-events-none absolute inset-0">
         <div className="absolute -left-32 -top-32 h-[30rem] w-[30rem] rounded-full bg-[radial-gradient(circle,rgba(42,111,214,0.38),transparent_70%)]" />

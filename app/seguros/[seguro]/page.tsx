@@ -31,7 +31,7 @@ export default async function PaginaSeguro({ params }: { params: Promise<{ segur
   const otros = seguros.filter((o) => o.slug !== s.slug).slice(0, 4);
 
   return (
-    <div className="relative overflow-hidden bg-gradient-to-b from-[#0b1b36] via-[#0f2a3a] to-[#122d2f]">
+    <div className="relative overflow-clip bg-gradient-to-b from-[#0b1b36] via-[#0f2a3a] to-[#122d2f]">
       {/* Luces difusas de fondo, igual que la home y el footer */}
       <div aria-hidden className="pointer-events-none absolute inset-0">
         <div className="absolute -left-40 top-[450px] h-[32rem] w-[32rem] rounded-full bg-[radial-gradient(circle,rgba(42,111,214,0.38),transparent_70%)]" />
