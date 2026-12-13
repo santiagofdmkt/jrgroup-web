@@ -11,14 +11,14 @@ const DORADO = "#B59963";
 
 // Seguros que se muestran en la home (foto + nombre + bajada corta)
 const seguros = [
-  { nombre: "Auto", bajada: "Terceros y todo riesgo", foto: "/img/home/auto.jpg", destacado: true },
-  { nombre: "Hogar", bajada: "Incendio, robo y más", foto: "/img/home/hogar.jpg", destacado: true },
-  { nombre: "Vida y ahorro", bajada: "Protegé a tu familia", foto: "/img/home/vida.jpg", destacado: false },
-  { nombre: "Retiro", bajada: "Tu jubilación privada", foto: "/img/home/retiro.jpg", destacado: false },
-  { nombre: "Comercio", bajada: "Integral para tu local", foto: "/img/home/comercio.jpg", destacado: false },
-  { nombre: "ART", bajada: "Para tus empleados", foto: "/img/home/art.jpg", destacado: false },
-  { nombre: "Viaje", bajada: "Asistencia al viajero", foto: "/img/home/viaje.webp", destacado: false },
-  { nombre: "Caución y otros", bajada: "Alquileres, RC y más", foto: "/img/home/caucion.jpg", destacado: false },
+  { nombre: "Auto", bajada: "Terceros y todo riesgo", foto: "/img/home/auto.jpg", destacado: true, href: "/seguros/seguro-de-auto" },
+  { nombre: "Hogar", bajada: "Incendio, robo y más", foto: "/img/home/hogar.jpg", destacado: true, href: "/seguros/seguro-de-hogar" },
+  { nombre: "Vida y ahorro", bajada: "Protegé a tu familia", foto: "/img/home/vida.jpg", destacado: false, href: "/seguros/seguros-de-vida-y-ahorro" },
+  { nombre: "Retiro", bajada: "Tu jubilación privada", foto: "/img/home/retiro.jpg", destacado: false, href: "/seguros/seguros-de-vida-y-ahorro" },
+  { nombre: "Comercio", bajada: "Integral para tu local", foto: "/img/home/comercio.jpg", destacado: false, href: "/seguros/seguro-integral-de-comercio" },
+  { nombre: "ART", bajada: "Para tus empleados", foto: "/img/home/art.jpg", destacado: false, href: "/seguros/seguros-art" },
+  { nombre: "Viaje", bajada: "Asistencia al viajero", foto: "/img/home/viaje.webp", destacado: false, href: "/seguros/seguro-de-viaje" },
+  { nombre: "Caución y otros", bajada: "Alquileres, RC y más", foto: "/img/home/caucion.jpg", destacado: false, href: "/seguros" },
 ];
 
 // Las 10 prepagas: nombre, pagina y logo (ya existen en el proyecto)
@@ -126,11 +126,9 @@ export default function Home() {
 
           <div className="grid grid-cols-2 gap-3 md:grid-cols-4 md:gap-4">
             {seguros.map((s) => (
-              <a
+              <NextLink
                 key={s.nombre}
-                href={linkWhatsapp(`Hola JR Group! Quiero cotizar un seguro de ${s.nombre}.`)}
-                target="_blank"
-                rel="noopener noreferrer"
+                href={s.href}
                 className="group relative h-52 overflow-hidden rounded-2xl shadow-lg shadow-black/30 ring-[#B59963] transition duration-300 hover:-translate-y-1 hover:shadow-2xl hover:ring-2 md:h-64"
               >
                 <NextImage src={s.foto} alt={`Seguro de ${s.nombre}`} fill sizes="(min-width: 768px) 25vw, 50vw" className="object-cover transition duration-700 group-hover:scale-110" />
@@ -142,10 +140,10 @@ export default function Home() {
                   <p className="text-xl font-extrabold drop-shadow md:text-2xl">{s.nombre}</p>
                   <p className="text-sm text-white/80">{s.bajada}</p>
                   <span className="mt-3 inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3 py-1 text-sm font-bold backdrop-blur transition group-hover:bg-[#B59963]">
-                    Cotizar <span className="transition group-hover:translate-x-1">→</span>
+                    Ver más <span className="transition group-hover:translate-x-1">→</span>
                   </span>
                 </div>
-              </a>
+              </NextLink>
             ))}
           </div>
         </div>
