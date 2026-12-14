@@ -185,7 +185,7 @@ export default function Home() {
                 href={`/${p.slug}`}
                 className="group relative aspect-[3/2] overflow-hidden rounded-2xl bg-white shadow-lg ring-[#B59963] transition duration-300 hover:-translate-y-1 hover:shadow-2xl hover:ring-4"
               >
-                <NextImage src={`/img/logo-${p.slug}.png`} alt={p.nombre} fill sizes="(min-width: 768px) 20vw, 50vw" className="object-cover transition duration-500 group-hover:scale-105" />
+                <NextImage src={`/img/tarjetas/${p.slug}.png`} alt={p.nombre} fill sizes="(min-width: 768px) 20vw, 50vw" className="object-cover transition duration-500 group-hover:scale-105" />
                 <span className="absolute inset-x-0 bottom-0 translate-y-full bg-[#122d2f]/90 py-2 text-center text-sm font-bold text-white transition duration-300 group-hover:translate-y-0">
                   Ver planes →
                 </span>
