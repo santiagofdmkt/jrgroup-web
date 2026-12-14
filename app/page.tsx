@@ -60,52 +60,63 @@ export default function Home() {
         <div className="absolute -left-32 top-[3900px] h-[30rem] w-[30rem] rounded-full bg-[radial-gradient(circle,rgba(45,110,114,0.5),transparent_70%)]" />
         <div className="absolute -right-32 top-[4500px] h-[30rem] w-[30rem] rounded-full bg-[radial-gradient(circle,rgba(23,179,166,0.28),transparent_70%)]" />
       </div>
-      {/* 1. HERO: dos ramas del negocio bien identificadas */}
-      <section className="relative px-3 pb-3 pt-3 md:px-4 md:pb-4">
-        <p className="py-3 text-center text-sm font-bold tracking-[0.2em] text-white/70 md:py-4">¿QUÉ ESTÁS BUSCANDO?</p>
-        <div className="grid gap-3 md:grid-cols-2 md:gap-4">
-          {/* RAMA SEGUROS */}
-          <div className="relative flex min-h-[520px] items-end overflow-hidden rounded-3xl border-t-4 p-5 md:min-h-[600px] md:p-10" style={{ borderColor: "#ffffff" }}>
-            <NextImage src="/img/home/hero-seguros.jpg" alt="Seguros JR Group" fill priority sizes="(min-width: 768px) 50vw, 100vw" className="object-cover" />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#122d2f] via-[#122d2f]/55 to-[#122d2f]/5" />
-            <div className="relative w-full max-w-xl rounded-2xl border border-white/20 bg-white/10 p-6 text-white shadow-2xl backdrop-blur-md md:p-8">
-              <div className="flex items-center gap-3">
-                <span className="text-4xl font-extrabold text-white/40">01</span>
-                <span className="rounded-md bg-white px-3 py-1.5 text-xs font-extrabold tracking-[0.18em]" style={{ color: VERDE }}>SEGUROS</span>
-              </div>
-              <h1 className="mt-4 text-4xl font-extrabold leading-tight drop-shadow md:text-5xl">Asegurá lo tuyo</h1>
-              <div className="mt-4 flex flex-wrap gap-2">
-                {["Auto", "Hogar", "Vida", "Retiro", "Comercio"].map((t) => (
-                  <span key={t} className="rounded-full border border-white/30 bg-black/20 px-3 py-1 text-sm font-semibold">{t}</span>
-                ))}
-              </div>
-              <a href="#seguros" className={`${BOTON} mt-6 bg-white ring-white/40`} style={{ color: VERDE }}>
-                Ver seguros
-                <span className="transition group-hover/btn:translate-x-1.5">→</span>
-              </a>
-            </div>
+      {/* 1. HERO: titulo de marca + las dos ramas del negocio */}
+      <section className="relative px-4 pb-10 pt-10 md:pb-16 md:pt-16">
+        <div className="mx-auto max-w-6xl">
+          {/* Titulo y bajada */}
+          <div className="max-w-4xl">
+            <p className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-1.5 text-xs font-bold tracking-[0.18em] text-white/80">
+              <span className="h-2 w-2 rounded-full bg-[#B59963]" />
+              ASESORES DE SEGUROS Y PREPAGAS
+            </p>
+            <h1 className="mt-5 text-4xl font-extrabold leading-[1.1] text-white md:text-6xl">
+              Protegé lo tuyo <span className="text-[#C2A46D]">y a los tuyos</span>
+            </h1>
+            <p className="mt-4 max-w-3xl text-lg text-white/75 md:text-xl">
+              <strong className="text-white">Cotizá</strong> tu seguro o tu prepaga. Te asesoramos sin costo y sin vueltas.
+            </p>
           </div>
 
-          {/* RAMA PREPAGAS */}
-          <div className="relative flex min-h-[520px] items-end overflow-hidden rounded-3xl border-t-4 p-5 md:min-h-[600px] md:p-10" style={{ borderColor: DORADO }}>
-            <NextImage src="/img/home/hero-prepagas.jpg" alt="Prepagas JR Group" fill priority sizes="(min-width: 768px) 50vw, 100vw" className="object-cover" />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#1D4447] via-[#1D4447]/55 to-[#1D4447]/5" />
-            <div className="relative w-full max-w-xl rounded-2xl border border-white/20 bg-white/10 p-6 text-white shadow-2xl backdrop-blur-md md:p-8">
-              <div className="flex items-center gap-3">
-                <span className="text-4xl font-extrabold text-white/40">02</span>
-                <span className="rounded-md px-3 py-1.5 text-xs font-extrabold tracking-[0.18em] text-white" style={{ backgroundColor: DORADO }}>PREPAGAS</span>
+          {/* Las dos ramas: tarjetas con foto, todo el bloque es un link */}
+          <div className="mt-8 grid gap-4 md:mt-10 md:grid-cols-2 md:gap-6">
+            <NextLink
+              href="/seguros"
+              className="group relative flex h-72 items-end overflow-hidden rounded-3xl shadow-2xl ring-1 ring-white/10 transition duration-300 hover:-translate-y-1 hover:ring-2 hover:ring-white/60 md:h-[22rem]"
+            >
+              <NextImage src="/img/home/hero-seguros.jpg" alt="Seguros JR Group" fill priority sizes="(min-width: 768px) 50vw, 100vw" className="object-cover transition duration-700 group-hover:scale-105" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#0b1b36] via-[#0b1b36]/60 to-transparent" />
+              <div className="relative w-full p-6 text-white md:p-8">
+                <span className="rounded-md bg-white px-3 py-1 text-[11px] font-extrabold tracking-[0.18em] text-[#1D4447]">01 · SEGUROS</span>
+                <h2 className="mt-3 text-3xl font-extrabold md:text-4xl">Asegurá lo tuyo</h2>
+                <p className="mt-1 text-white/80">Auto, hogar, vida, retiro, comercio y más.</p>
+                <span className="mt-4 inline-flex items-center gap-2 rounded-xl bg-white px-6 py-3 font-bold text-[#1D4447] shadow-lg transition group-hover:shadow-2xl">
+                  Ver seguros <span className="transition group-hover:translate-x-1.5">→</span>
+                </span>
               </div>
-              <h2 className="mt-4 text-4xl font-extrabold leading-tight drop-shadow md:text-5xl">Elegí tu prepaga</h2>
-              <div className="mt-4 flex flex-wrap gap-2">
-                {["SanCor Salud", "Avalian", "Medifé", "Galeno", "+6 más"].map((t) => (
-                  <span key={t} className="rounded-full border border-white/30 bg-black/20 px-3 py-1 text-sm font-semibold">{t}</span>
-                ))}
+            </NextLink>
+
+            <NextLink
+              href="/prepagas"
+              className="group relative flex h-72 items-end overflow-hidden rounded-3xl shadow-2xl ring-1 ring-white/10 transition duration-300 hover:-translate-y-1 hover:ring-2 hover:ring-[#C2A46D] md:h-[22rem]"
+            >
+              <NextImage src="/img/home/hero-prepagas.jpg" alt="Prepagas JR Group" fill priority sizes="(min-width: 768px) 50vw, 100vw" className="object-cover object-[30%_center] transition duration-700 group-hover:scale-105" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#0b1b36] via-[#0b1b36]/60 to-transparent" />
+              <div className="relative w-full p-6 text-white md:p-8">
+                <span className="rounded-md bg-[#B59963] px-3 py-1 text-[11px] font-extrabold tracking-[0.18em] text-[#122d2f]">02 · PREPAGAS</span>
+                <h2 className="mt-3 text-3xl font-extrabold md:text-4xl">Elegí tu prepaga</h2>
+                <p className="mt-1 text-white/80">SanCor Salud, Avalian, Medifé, Galeno y 6 más.</p>
+                <span className="mt-4 inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-[#B59963] to-[#C2A46D] px-6 py-3 font-bold text-[#122d2f] shadow-lg transition group-hover:shadow-2xl">
+                  Cotizar prepaga <span className="transition group-hover:translate-x-1.5">→</span>
+                </span>
               </div>
-              <NextLink href="/prepagas" className={`${BOTON} mt-6 text-white ring-[#B59963]/40`} style={{ backgroundColor: DORADO }}>
-                Cotizar prepaga
-                <span className="transition group-hover/btn:translate-x-1.5">→</span>
-              </NextLink>
-            </div>
+            </NextLink>
+          </div>
+
+          {/* Datos de confianza */}
+          <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm text-white/60">
+            <span><strong className="text-white">+10 años</strong> asesorando</span>
+            <span><strong className="text-white">Sin costo</strong> para vos</span>
+            <span>Inscriptos en la SSN · <strong className="text-white">N.° 106938</strong></span>
           </div>
         </div>
       </section>
