@@ -122,7 +122,7 @@ export default function Home() {
       </section>
 
       {/* 2. SEGUROS: tarjetas con foto y texto destacado */}
-      <section id="seguros" className="relative scroll-mt-24 py-16 md:py-20">
+      <section id="seguros" className="relative scroll-mt-24 pb-16 pt-10 md:pb-20 md:pt-12">
         <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#B59963]/60 to-transparent" />
         <div className="mx-auto max-w-6xl px-4">
           <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
