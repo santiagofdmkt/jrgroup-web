@@ -69,7 +69,7 @@ export default function Home() {
               <span className="h-2 w-2 rounded-full bg-[#B59963]" />
               ASESORES DE SEGUROS Y PREPAGAS
             </p>
-            <h1 className="mt-5 text-4xl font-extrabold leading-[1.1] text-white md:text-6xl">
+            <h1 className="mt-5 whitespace-nowrap text-[6.6vw] font-extrabold leading-[1.1] text-white md:whitespace-normal md:text-6xl">
               Protegé lo tuyo <span className="text-[#C2A46D]">y a los tuyos</span>
             </h1>
             <p className="mt-4 max-w-3xl text-lg text-white/75 md:text-xl">
