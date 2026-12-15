@@ -22,9 +22,7 @@ export default function Footer() {
       <div className="relative mx-auto grid max-w-6xl grid-cols-2 gap-x-6 gap-y-10 px-4 pb-10 pt-14 sm:gap-12 lg:grid-cols-[1.3fr_1.2fr_1fr_0.8fr] lg:pb-12 lg:pt-16">
         {/* Marca */}
         <div className="col-span-2 sm:col-span-1">
-          <div className="inline-flex rounded-2xl bg-white px-4 py-3 shadow-lg shadow-black/20">
-            <NextImage src="/img/logo-jr-group.png" alt="JR Group Seguros y Prepagas" width={174} height={64} className="h-12 w-auto" />
-          </div>
+          <NextImage src="/img/logo-jr-escudo-claro.png" alt="JR Group - Protección integral, salud y retiro" width={776} height={200} className="h-14 w-auto" />
           <p className="mt-6 text-sm leading-relaxed text-white/70">
             <strong className="text-white">Asesores de Seguros y Prepagas.</strong> Comparamos las principales
             aseguradoras y prepagas del país para que elijas <strong className="text-white">lo que más te conviene</strong>.
