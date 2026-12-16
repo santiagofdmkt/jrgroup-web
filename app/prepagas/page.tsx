@@ -4,6 +4,14 @@ import TarjetasPrepagas from "@/components/TarjetasPrepagas";
 import QuienesSomos from "@/components/QuienesSomos";
 import BandaContacto from "@/components/BandaContacto";
 import PorQueNosotros from "@/components/PorQueNosotros";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Prepagas | Compará 10 prepagas | JR Group",
+  description:
+    "Compará planes y valores de 10 prepagas: SanCor Salud, Swiss Medical, Medifé, Omint, Galeno y más. Asesoramiento gratis y sin compromiso.",
+  alternates: { canonical: "/prepagas" },
+};
 
 export default function Home() {
   return (
