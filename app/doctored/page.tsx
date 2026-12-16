@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import NextImage from "next/image";
 import { linkWhatsapp } from "@/data/contacto";
+import { avisarLead } from "@/lib/medicion";
 
 // ====== DATOS DE LA PREPAGA (para armar otra landing, se cambia solo esta parte) ======
 const PREPAGA = "DoctoRed";
@@ -97,6 +98,7 @@ function FormularioCotizacion({ plan }: { plan?: string }) {
       });
       if (!res.ok) throw new Error();
       setEnviado(true);
+      avisarLead(PREPAGA);
     } catch {
       setError(true);
     } finally {

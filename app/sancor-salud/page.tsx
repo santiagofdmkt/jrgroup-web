@@ -4,6 +4,7 @@ import { useState, useEffect, useRef } from 'react'
 import Image from 'next/image'
 import NextImage from 'next/image'
 import { linkWhatsapp } from '@/data/contacto'
+import { avisarLead } from '@/lib/medicion'
 
 type Plan = { id: string; nombre: string; color: string; img: string; info: string; popular?: boolean }
 
@@ -103,6 +104,7 @@ export default function SancorSaludPage() {
       })
       if (!res.ok) throw new Error()
       setEnviado(true)
+      avisarLead('SanCor Salud')
     } catch {
       setError(true)
     } finally {
@@ -134,6 +136,7 @@ export default function SancorSaludPage() {
       })
       if (!res.ok) throw new Error()
       setModalEnviado(true)
+      avisarLead('SanCor Salud')
     } catch {
       setError(true)
     } finally {
