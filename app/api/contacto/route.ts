@@ -6,7 +6,7 @@ import { asuntoLead, htmlLead } from '@/lib/leadMail'
 const resend = new Resend(process.env.RESEND_API_KEY)
 
 const FROM = process.env.RESEND_FROM ?? 'Leads <info@elegisancor.com.ar>'
-const TO = process.env.LEADS_EMAIL ?? ''
+const TO = (process.env.LEADS_EMAIL ?? '').split(',').map((m) => m.trim()).filter(Boolean)
 
 export async function POST(req: Request) {
   try {
