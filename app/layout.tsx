@@ -13,9 +13,10 @@ const roboto = Roboto({
 });
 
 export const metadata: Metadata = {
-  title: "JR Group | Prepagas y coberturas médicas",
+  metadataBase: new URL("https://jrgroup.com.ar"),
+  title: "JR Group | Seguros y prepagas",
   description:
-    "Compará prepagas y elegí la mejor cobertura médica para vos y tu familia. Asesoramiento gratis y sin compromiso.",
+    "Seguros y prepagas en un solo lugar. Compará coberturas para vos, tu familia y tu negocio. Asesoramiento gratis y sin compromiso.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
