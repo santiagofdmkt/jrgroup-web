@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { prepagas } from "@/data/prepagas";
 import { linkWhatsapp } from "@/data/contacto";
+import { avisarLead } from "@/lib/medicion";
 
 type Props = {
   prepagaInicial?: string; // si viene una prepaga, aparece ya marcada
@@ -62,6 +63,7 @@ export default function FormularioLead({ prepagaInicial = "", compacto = false }
       });
       if (!r.ok) throw new Error("fallo el envio");
       setEstado("ok");
+      avisarLead(prepaga);
     } catch {
       // Si el envio falla (por ejemplo, antes de conectar Supabase), mandamos los datos por WhatsApp
       const texto = `Hola JR Group! Quiero cotizar.\nNombre: ${nombre}\nTeléfono: ${telefono}\nLocalidad: ${localidad}\nIngreso: ${tipoIngreso}\nPara: ${grupoFamiliar}\nPrepagas: ${prepaga}`;
