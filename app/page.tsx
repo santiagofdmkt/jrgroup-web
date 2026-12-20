@@ -13,10 +13,10 @@ const CLARO = "#e8e8ed"; // gris claro tipo Mac (no blanco puro)
 
 // Seguros que se muestran en la home (foto + nombre + bajada corta)
 const seguros = [
-  { nombre: "Auto", bajada: "Terceros y todo riesgo", foto: "/img/home/auto.jpg", destacado: true, href: "/seguros/seguro-de-auto" },
-  { nombre: "Hogar", bajada: "Incendio, robo y más", foto: "/img/home/hogar.jpg", destacado: true, href: "/seguros/seguro-de-hogar" },
-  { nombre: "Vida y ahorro", bajada: "Protegé a tu familia", foto: "/img/home/vida.jpg", destacado: false, href: "/seguros/seguros-de-vida-y-ahorro" },
-  { nombre: "Retiro", bajada: "Tu jubilación privada", foto: "/img/home/retiro.jpg", destacado: false, href: "/seguros/seguros-de-vida-y-ahorro" },
+  { nombre: "Vida y ahorro", bajada: "Protegé a tu familia", foto: "/img/home/vida.jpg", destacado: true, href: "/seguros/seguros-de-vida-y-ahorro" },
+  { nombre: "Retiro", bajada: "Tu jubilación privada", foto: "/img/home/retiro.jpg", destacado: true, href: "/seguros/seguros-de-vida-y-ahorro" },
+  { nombre: "Auto", bajada: "Terceros y todo riesgo", foto: "/img/home/auto.jpg", destacado: false, href: "/seguros/seguro-de-auto" },
+  { nombre: "Hogar", bajada: "Incendio, robo y más", foto: "/img/home/hogar.jpg", destacado: false, href: "/seguros/seguro-de-hogar" },
   { nombre: "Comercio", bajada: "Integral para tu local", foto: "/img/home/comercio.jpg", destacado: false, href: "/seguros/seguro-integral-de-comercio" },
   { nombre: "ART", bajada: "Para tus empleados", foto: "/img/home/art.jpg", destacado: false, href: "/seguros/seguros-art" },
   { nombre: "Viaje", bajada: "Asistencia al viajero", foto: "/img/home/viaje.webp", destacado: false, href: "/seguros/seguro-de-viaje" },
@@ -86,13 +86,13 @@ export default function Home() {
               href="/seguros"
               className="group relative flex h-72 items-end overflow-hidden rounded-3xl shadow-2xl ring-1 ring-white/10 transition duration-300 hover:-translate-y-1 hover:ring-2 hover:ring-white/60 md:h-[22rem]"
             >
-              <NextImage src="/img/home/hero-seguros.jpg" alt="Seguros JR Group" fill priority sizes="(min-width: 768px) 50vw, 100vw" className="object-cover transition duration-700 group-hover:scale-105" />
+              <NextImage src="/img/home/hero-seguros-familia.jpg" alt="Familia protegida con seguros JR Group" fill priority sizes="(min-width: 768px) 50vw, 100vw" className="object-cover transition duration-700 group-hover:scale-105" />
               {/* Velo solo abajo, donde va el texto: la foto se ve con luz */}
               <div className="absolute inset-x-0 bottom-0 h-3/4 bg-gradient-to-t from-[#0b1b36]/95 via-[#0b1b36]/45 to-transparent" />
               <div className="relative w-full p-6 text-white md:p-8">
                 <span className="rounded-md bg-white px-3 py-1 text-xs font-extrabold tracking-[0.18em] text-[#0b1b36]">SEGUROS</span>
                 <h2 className="mt-3 text-3xl font-extrabold drop-shadow md:text-4xl">Asegurá lo tuyo</h2>
-                <p className="mt-1 text-white/90 drop-shadow">Auto, hogar, vida, retiro, comercio y más.</p>
+                <p className="mt-1 text-white/90 drop-shadow">Vida, retiro, auto, hogar y más.</p>
                 <span className="mt-4 inline-flex items-center gap-2 rounded-xl bg-white px-6 py-3 font-bold text-[#0b1b36] shadow-lg transition group-hover:shadow-2xl">
                   Ver seguros <span className="transition group-hover:translate-x-1.5">→</span>
                 </span>
@@ -103,7 +103,7 @@ export default function Home() {
               href="/prepagas"
               className="group relative flex h-72 items-end overflow-hidden rounded-3xl shadow-2xl ring-1 ring-white/10 transition duration-300 hover:-translate-y-1 hover:ring-2 hover:ring-[#C2A46D] md:h-[22rem]"
             >
-              <NextImage src="/img/home/hero-prepagas.jpg" alt="Prepagas JR Group" fill priority sizes="(min-width: 768px) 50vw, 100vw" className="object-cover object-[30%_center] transition duration-700 group-hover:scale-105" />
+              <NextImage src="/img/home/hero-prepagas-joven.jpg" alt="Familia joven con cobertura médica" fill priority sizes="(min-width: 768px) 50vw, 100vw" className="object-cover object-center transition duration-700 group-hover:scale-105" />
               <div className="absolute inset-x-0 bottom-0 h-3/4 bg-gradient-to-t from-[#0b1b36]/95 via-[#0b1b36]/45 to-transparent" />
               <div className="relative w-full p-6 text-white md:p-8">
                 <span className="rounded-md bg-[#B59963] px-3 py-1 text-xs font-extrabold tracking-[0.18em] text-[#0b1b36]">COBERTURA MÉDICA · PREPAGAS</span>
@@ -152,7 +152,7 @@ export default function Home() {
                 {/* Velo solo en la mitad de abajo: la foto queda viva arriba */}
                 <div className="absolute inset-x-0 bottom-0 h-2/3 bg-gradient-to-t from-[#0b1b36]/95 via-[#0b1b36]/50 to-transparent" />
                 {s.destacado && (
-                  <span className="absolute right-3 top-3 rounded-md px-2 py-1 text-[11px] font-bold text-[#0b1b36] shadow" style={{ backgroundColor: DORADO }}>Más pedido</span>
+                  <span className="absolute right-3 top-3 rounded-md px-2 py-1 text-[11px] font-bold text-[#0b1b36] shadow" style={{ backgroundColor: DORADO }}>Recomendado</span>
                 )}
                 <div className="absolute inset-x-0 bottom-0 p-4 text-white">
                   <p className="text-xl font-extrabold drop-shadow md:text-2xl">{s.nombre}</p>

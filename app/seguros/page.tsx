@@ -55,10 +55,10 @@ export default function PaginaSeguros() {
           <div className="relative">
             <div aria-hidden className="absolute -inset-3 -z-0 rotate-2 rounded-3xl bg-gradient-to-br from-[#B59963]/50 to-transparent" />
             <div className="relative h-64 overflow-hidden rounded-3xl shadow-2xl ring-1 ring-white/10 md:h-[24rem]">
-              <NextImage src="/img/home/hero-seguros.jpg" alt="Seguro de auto JR Group" fill priority sizes="(min-width: 768px) 50vw, 100vw" className="object-cover" />
+              <NextImage src="/img/home/hero-seguros-familia.jpg" alt="Familia protegida con seguros JR Group" fill priority sizes="(min-width: 768px) 50vw, 100vw" className="object-cover" />
               <div className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-[#0b1b36]/80 to-transparent" />
               <p className="absolute bottom-4 left-5 rounded-full bg-white px-4 py-1.5 text-sm font-bold text-[#0b1b36] shadow">
-                Auto y hogar: los más pedidos
+                Vida y retiro: protegé tu futuro
               </p>
             </div>
           </div>
