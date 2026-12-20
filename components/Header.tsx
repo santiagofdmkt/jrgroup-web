@@ -62,7 +62,7 @@ export default function Header() {
           <NextLink
             href="/#contacto"
             onClick={(e) => irA(e, "/#contacto")}
-            className="rounded-xl bg-gradient-to-r from-[#B59963] to-[#C2A46D] px-6 py-3 text-sm font-bold uppercase tracking-wide text-[#122d2f] shadow-md ring-0 ring-[#C2A46D]/40 transition duration-300 hover:-translate-y-0.5 hover:shadow-xl hover:ring-4"
+            className="rounded-xl bg-gradient-to-r from-[#B59963] to-[#C2A46D] px-6 py-3 text-sm font-bold uppercase tracking-wide text-[#0b1b36] shadow-md ring-0 ring-[#C2A46D]/40 transition duration-300 hover:-translate-y-0.5 hover:shadow-xl hover:ring-4"
           >
             Cotizá gratis
           </NextLink>
@@ -100,7 +100,7 @@ export default function Header() {
           <NextLink
             href="/#contacto"
             onClick={(e) => irA(e, "/#contacto")}
-            className="mt-4 block rounded-xl bg-gradient-to-r from-[#B59963] to-[#C2A46D] py-3 text-center text-sm font-bold uppercase text-[#122d2f]"
+            className="mt-4 block rounded-xl bg-gradient-to-r from-[#B59963] to-[#C2A46D] py-3 text-center text-sm font-bold uppercase text-[#0b1b36]"
           >
             Cotizá gratis
           </NextLink>

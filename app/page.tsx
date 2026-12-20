@@ -57,7 +57,7 @@ export default function Home() {
         <div className="absolute -left-40 top-[1100px] h-[32rem] w-[32rem] rounded-full bg-[radial-gradient(circle,rgba(42,111,214,0.3),transparent_70%)]" />
         <div className="absolute -right-32 top-[2600px] h-[30rem] w-[30rem] rounded-full bg-[radial-gradient(circle,rgba(42,111,214,0.35),transparent_70%)]" />
         <div className="absolute -left-40 top-[3300px] h-[32rem] w-[32rem] rounded-full bg-[radial-gradient(circle,rgba(181,153,99,0.18),transparent_70%)]" />
-        <div className="absolute -right-32 top-[4000px] h-[30rem] w-[30rem] rounded-full bg-[radial-gradient(circle,rgba(23,179,166,0.12),transparent_70%)]" />
+        <div className="absolute -right-32 top-[4000px] h-[30rem] w-[30rem] rounded-full bg-[radial-gradient(circle,rgba(42,111,214,0.3),transparent_70%)]" />
       </div>
 
       {/* 1. HERO: titulo de marca + las dos ramas del negocio */}

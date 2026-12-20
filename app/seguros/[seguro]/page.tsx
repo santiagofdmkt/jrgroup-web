@@ -6,7 +6,7 @@ import { notFound } from "next/navigation";
 import { linkWhatsapp } from "@/data/contacto";
 import { seguros, buscarSeguro } from "@/data/seguros";
 
-const VERDE_OSCURO = "#122d2f";
+const AZUL = "#0b1b36";
 const DORADO = "#B59963";
 
 // Genera las 10 paginas al compilar
@@ -31,13 +31,13 @@ export default async function PaginaSeguro({ params }: { params: Promise<{ segur
   const otros = seguros.filter((o) => o.slug !== s.slug).slice(0, 4);
 
   return (
-    <div className="relative overflow-clip bg-gradient-to-b from-[#0b1b36] via-[#0f2a3a] to-[#122d2f]">
-      {/* Luces difusas de fondo, igual que la home y el footer */}
+    <div className="relative overflow-clip bg-gradient-to-b from-[#0b1b36] via-[#0e2547] to-[#0b1b36]">
+      {/* Luces difusas de fondo: azul y dorado, sin verdes (paleta azul 20/12) */}
       <div aria-hidden className="pointer-events-none absolute inset-0">
         <div className="absolute -left-40 top-[450px] h-[32rem] w-[32rem] rounded-full bg-[radial-gradient(circle,rgba(42,111,214,0.38),transparent_70%)]" />
-        <div className="absolute -right-40 top-[900px] h-[30rem] w-[30rem] rounded-full bg-[radial-gradient(circle,rgba(23,179,166,0.28),transparent_70%)]" />
+        <div className="absolute -right-40 top-[900px] h-[30rem] w-[30rem] rounded-full bg-[radial-gradient(circle,rgba(56,130,230,0.25),transparent_70%)]" />
         <div className="absolute -left-32 top-[1500px] h-[30rem] w-[30rem] rounded-full bg-[radial-gradient(circle,rgba(181,153,99,0.2),transparent_70%)]" />
-        <div className="absolute -right-32 top-[2100px] h-[30rem] w-[30rem] rounded-full bg-[radial-gradient(circle,rgba(45,110,114,0.5),transparent_70%)]" />
+        <div className="absolute -right-32 top-[2100px] h-[30rem] w-[30rem] rounded-full bg-[radial-gradient(circle,rgba(42,111,214,0.3),transparent_70%)]" />
       </div>
 
       {/* 1. HERO con foto */}
@@ -49,14 +49,14 @@ export default async function PaginaSeguro({ params }: { params: Promise<{ segur
             <NextLink href="/" className="hover:text-[#C2A46D]">Inicio</NextLink> ›{" "}
             <NextLink href="/seguros" className="hover:text-[#C2A46D]">Seguros</NextLink> › {s.nombre}
           </p>
-          <span className="mt-4 inline-block rounded-md px-3 py-1.5 text-xs font-extrabold tracking-[0.18em] text-[#122d2f]" style={{ backgroundColor: DORADO }}>SEGUROS</span>
+          <span className="mt-4 inline-block rounded-md px-3 py-1.5 text-xs font-extrabold tracking-[0.18em]" style={{ backgroundColor: DORADO, color: AZUL }}>SEGUROS</span>
           <h1 className="mt-3 text-4xl font-extrabold leading-tight drop-shadow md:text-6xl">{s.titulo}</h1>
           <p className="mt-3 max-w-2xl text-lg text-white/85 md:text-xl">{s.lema}</p>
           <a
             href={wa}
             target="_blank"
             rel="noopener noreferrer"
-            className="group/btn mt-7 inline-flex items-center gap-3 rounded-xl bg-gradient-to-r from-[#B59963] to-[#C2A46D] px-8 py-4 text-lg font-bold text-[#122d2f] shadow-lg ring-0 ring-[#C2A46D]/40 transition duration-300 hover:-translate-y-1 hover:shadow-2xl hover:ring-4"
+            className="group/btn mt-7 inline-flex items-center gap-3 rounded-xl bg-gradient-to-r from-[#B59963] to-[#C2A46D] px-8 py-4 text-lg font-bold text-[#0b1b36] shadow-lg ring-0 ring-[#C2A46D]/40 transition duration-300 hover:-translate-y-1 hover:shadow-2xl hover:ring-4"
           >
             Cotizar por WhatsApp
             <span className="transition group-hover/btn:translate-x-1.5">→</span>
@@ -83,7 +83,7 @@ export default async function PaginaSeguro({ params }: { params: Promise<{ segur
                 <ul className={`mt-4 grid gap-2.5 ${s.bloques.length === 1 ? "md:grid-cols-2 md:gap-x-10" : ""}`}>
                   {b.items.map((i) => (
                     <li key={i} className="flex gap-2.5 text-white/85">
-                      <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#B59963] text-xs font-bold text-[#122d2f]">✓</span>
+                      <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#B59963] text-xs font-bold text-[#0b1b36]">✓</span>
                       {i}
                     </li>
                   ))}
@@ -94,9 +94,9 @@ export default async function PaginaSeguro({ params }: { params: Promise<{ segur
         </div>
       </section>
 
-      {/* 3. BANDA DE COTIZACION */}
+      {/* 3. BANDA DE COTIZACION (azul, boton dorado) */}
       <section className="relative px-4 pb-14 md:pb-16">
-        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-6 rounded-3xl bg-gradient-to-r from-[#1D4447] to-[#204A4D] p-8 text-white shadow-2xl ring-1 ring-[#B59963]/30 md:p-12">
+        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-6 rounded-3xl bg-gradient-to-r from-[#0f2f6b] to-[#1550a8] p-8 text-white shadow-2xl ring-1 ring-[#B59963]/30 md:p-12">
           <div>
             <h2 className="text-3xl font-extrabold md:text-4xl">¿Cotizamos tu {s.titulo}?</h2>
             <p className="mt-2 text-lg text-white/80">{s.cierre}</p>
@@ -105,7 +105,7 @@ export default async function PaginaSeguro({ params }: { params: Promise<{ segur
             href={wa}
             target="_blank"
             rel="noopener noreferrer"
-            className="group/btn inline-flex items-center gap-3 rounded-xl bg-white px-8 py-4 text-lg font-bold text-[#1D4447] shadow-lg ring-0 ring-white/40 transition duration-300 hover:-translate-y-1 hover:shadow-2xl hover:ring-4"
+            className="group/btn inline-flex items-center gap-3 rounded-xl bg-gradient-to-r from-[#B59963] to-[#C2A46D] px-8 py-4 text-lg font-bold text-[#0b1b36] shadow-lg ring-0 ring-[#C2A46D]/40 transition duration-300 hover:-translate-y-1 hover:shadow-2xl hover:ring-4"
           >
             Pedir cotización
             <span className="transition group-hover/btn:translate-x-1.5">→</span>
@@ -126,7 +126,7 @@ export default async function PaginaSeguro({ params }: { params: Promise<{ segur
                 className="group relative h-40 overflow-hidden rounded-2xl shadow-lg ring-0 ring-[#B59963] transition duration-300 hover:-translate-y-1 hover:shadow-2xl hover:ring-2 md:h-48"
               >
                 <NextImage src={o.foto} alt={o.titulo} fill sizes="(min-width: 768px) 25vw, 50vw" className="object-cover transition duration-700 group-hover:scale-110" />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#122d2f] via-[#122d2f]/40 to-transparent" />
+                <div className="absolute inset-x-0 bottom-0 h-3/4 bg-gradient-to-t from-[#0b1b36]/95 via-[#0b1b36]/45 to-transparent" />
                 <span className="absolute bottom-4 left-4 text-lg font-extrabold text-white">{o.nombre}</span>
               </NextLink>
             ))}
