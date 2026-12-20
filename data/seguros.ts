@@ -109,7 +109,7 @@ export const seguros: Seguro[] = [
     titulo: "Seguro de Retiro",
     lema: "Tu jubilación, la armás vos.",
     bajada: "Complementá tu jubilación",
-    foto: "/img/home/vida.jpg",
+    foto: "/img/home/retiro-banner.jpg",
     intro: [
       "Un Seguro de Retiro te permite ahorrar mes a mes para tener un ingreso extra cuando dejes de trabajar, además de tu jubilación.",
       "Vos elegís cuánto aportar y hasta qué edad. Te ayudamos a comparar las opciones de las aseguradoras con las que trabajamos.",

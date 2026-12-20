@@ -14,7 +14,7 @@ const CLARO = "#e8e8ed"; // gris claro tipo Mac (no blanco puro)
 // Seguros que se muestran en la home (foto + nombre + bajada corta)
 const seguros = [
   { nombre: "Vida y ahorro", bajada: "Protegé a tu familia", foto: "/img/home/vida.jpg", destacado: true, href: "/seguros/seguros-de-vida-y-ahorro" },
-  { nombre: "Retiro", bajada: "Tu jubilación privada", foto: "/img/home/retiro.jpg", destacado: true, href: "/seguros/seguros-de-vida-y-ahorro" },
+  { nombre: "Retiro", bajada: "Tu jubilación privada", foto: "/img/home/retiro.jpg", destacado: true, href: "/seguros/seguro-de-retiro" },
   { nombre: "Auto", bajada: "Terceros y todo riesgo", foto: "/img/home/auto.jpg", destacado: false, href: "/seguros/seguro-de-auto" },
   { nombre: "Hogar", bajada: "Incendio, robo y más", foto: "/img/home/hogar.jpg", destacado: false, href: "/seguros/seguro-de-hogar" },
   { nombre: "Comercio", bajada: "Integral para tu local", foto: "/img/home/comercio.jpg", destacado: false, href: "/seguros/seguro-integral-de-comercio" },
