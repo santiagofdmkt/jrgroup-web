@@ -104,6 +104,48 @@ export const seguros: Seguro[] = [
     cierre: "Solicitá tu asesoramiento personalizado y empezá a capitalizar tu tranquilidad.",
   },
   {
+    slug: "seguro-de-retiro",
+    nombre: "Retiro",
+    titulo: "Seguro de Retiro",
+    lema: "Tu jubilación, la armás vos.",
+    bajada: "Complementá tu jubilación",
+    foto: "/img/home/vida.jpg",
+    intro: [
+      "Un Seguro de Retiro te permite ahorrar mes a mes para tener un ingreso extra cuando dejes de trabajar, además de tu jubilación.",
+      "Vos elegís cuánto aportar y hasta qué edad. Te ayudamos a comparar las opciones de las aseguradoras con las que trabajamos.",
+    ],
+    bloques: [
+      {
+        titulo: "¿Cómo funciona?",
+        items: [
+          "Aportás un monto mensual que elegís vos",
+          "Tu ahorro se capitaliza con el paso del tiempo",
+          "Al llegar a la edad de retiro, cobrás el capital o una renta mensual",
+          "Podés aumentar, bajar o pausar los aportes según la póliza",
+        ],
+      },
+      {
+        titulo: "¿Para quién es?",
+        items: [
+          "Monotributistas y autónomos",
+          "Empleados que quieren sumar a su jubilación",
+          "Profesionales independientes",
+          "Empresas que quieren dar un beneficio a su personal",
+        ],
+      },
+      {
+        titulo: "Beneficios",
+        items: [
+          "Un ingreso extra para cuando dejes de trabajar",
+          "Si fallecés antes, el ahorro queda para tus beneficiarios",
+          "Las primas pueden deducirse de Ganancias, dentro de los topes vigentes",
+          "Asesoramiento sin costo para elegir el plan",
+        ],
+      },
+    ],
+    cierre: "Pedí tu asesoramiento y empezá hoy a armar tu retiro.",
+  },
+  {
     slug: "seguro-integral-de-comercio",
     nombre: "Comercio",
     titulo: "Seguro Integral de Comercio",
