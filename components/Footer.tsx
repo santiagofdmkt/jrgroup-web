@@ -11,11 +11,11 @@ const enlace = "group inline-flex items-center gap-1.5 text-white/75 transition 
 
 export default function Footer() {
   return (
-    <footer className="relative overflow-hidden bg-[#122d2f] text-white">
+    <footer className="relative overflow-hidden bg-[#08152b] text-white">
       {/* Luces de fondo y linea dorada arriba */}
       <div aria-hidden className="pointer-events-none absolute inset-0">
-        <div className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-[#1D4447] via-[#B59963] to-[#1D4447]" />
-        <div className="absolute -left-32 -top-32 h-80 w-80 rounded-full bg-[radial-gradient(circle,rgba(45,110,114,0.5),transparent_70%)]" />
+        <div className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-[#0b1b36] via-[#B59963] to-[#0b1b36]" />
+        <div className="absolute -left-32 -top-32 h-80 w-80 rounded-full bg-[radial-gradient(circle,rgba(42,111,214,0.35),transparent_70%)]" />
         <div className="absolute -bottom-40 -right-24 h-96 w-96 rounded-full bg-[radial-gradient(circle,rgba(181,153,99,0.2),transparent_70%)]" />
       </div>
 
