@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 import NextImage from "next/image";
 import NextLink from "next/link";
 import { linkWhatsapp } from "@/data/contacto";
-import { seguros } from "@/data/seguros";
+import { segurosTarjetas } from "@/data/seguros";
 
 export const metadata: Metadata = {
   title: "Seguros | JR Group",
@@ -71,7 +71,7 @@ export default function PaginaSeguros() {
           <div className="mb-6 h-px bg-gradient-to-r from-transparent via-[#B59963]/60 to-transparent" />
           <h2 className="mb-6 text-2xl font-extrabold text-white md:text-3xl">¿Qué querés asegurar?</h2>
           <div className="grid grid-cols-2 gap-3 md:grid-cols-3 md:gap-5 lg:grid-cols-5">
-            {seguros.map((s) => (
+            {segurosTarjetas.map((s) => (
               <NextLink
                 key={s.slug}
                 href={`/seguros/${s.slug}`}

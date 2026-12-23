@@ -330,3 +330,21 @@ export const seguros: Seguro[] = [
 export function buscarSeguro(slug: string): Seguro | undefined {
   return seguros.find((s) => s.slug === slug);
 }
+
+// Orden de las tarjetas en /seguros. Sepelio no aparece en la grilla, pero su pagina sigue viva.
+const ORDEN_TARJETAS = [
+  "seguros-de-vida-y-ahorro",
+  "seguro-de-retiro",
+  "seguro-de-auto",
+  "seguro-de-hogar",
+  "seguro-integral-de-comercio",
+  "seguros-art",
+  "seguros-de-responsabilidad-civil",
+  "seguros-de-caucion",
+  "seguro-de-accidentes-personales",
+  "seguro-de-viaje",
+];
+
+export const segurosTarjetas: Seguro[] = ORDEN_TARJETAS.map((slug) => buscarSeguro(slug)).filter(
+  (s): s is Seguro => Boolean(s)
+);
